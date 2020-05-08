@@ -1,5 +1,5 @@
 * [安装](installation)
-* [快速开始](quick-start)
+* [快速开始](快速开始)
 * [获取参数](binder)
   * [uri]()
   * [query]()
