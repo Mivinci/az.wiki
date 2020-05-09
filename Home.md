@@ -13,7 +13,7 @@ Nut is a, oh sorry! is going to be a web framework with middlewares integrated. 
   * [GET](获取-get-参数)
   * [Form](获取-form-参数)
   * [Multipart Form](获取-multipart-form-参数)
-* [返回数据](render)
+* [返回数据](返回数据)
 * [超时控制](超时控制)
 * [缓存 API](缓存-api)
 * [中间件](中间件)
