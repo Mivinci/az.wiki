@@ -6,7 +6,7 @@ Nut is a, oh sorry! is going to be a web framework with middlewares integrated. 
 
 ## 目录
 
-* [安装](install)
-* [快速开始](quick-start)
-* [binder](binder)
-* [render](render)
+* [安装](安装)
+* [快速开始](快速开始)
+* [binder](获取参数)
+* [render](返回数据)
