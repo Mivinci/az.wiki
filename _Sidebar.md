@@ -1,5 +1,5 @@
 * [Home]()
-* [安装](install)
+* [安装](安装)
 * [快速开始](快速开始)
 * [获取参数](binder)
   * [uri](uri-binder)
