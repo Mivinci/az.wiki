@@ -17,3 +17,4 @@ Nut is a, oh sorry! is going to be a web framework with middlewares integrated. 
 * [超时控制](超时控制)
 * [缓存 API](缓存-api)
 * [中间件](中间件)
+* [注册回调任务](注册回调任务)
