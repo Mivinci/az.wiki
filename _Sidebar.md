@@ -4,7 +4,7 @@
 * [获取参数](binder)
   * [uri](获取-uri-参数)
   * [query](获取-get-参数)
-  * [post form](获取-form-参数)
+  * [form](获取-form-参数)
 * [返回数据](render)
 * [超时控制](超时控制)
 * [缓存 API](缓存-api)
