@@ -1,5 +1,12 @@
+Nut is a, oh sorry! is going to be a web framework with middlewares integrated. 🙄
+
+写这个的原因很简单，只是想在写服务端程序的时候少些几行代码，现有框架太灵活，Nut 只提供我需要的部分。
+
+考虑到该框架只有我一个人用，所以文档尽量用中文写，必要的地方再用英文。
+
 ## 目录
 
+* [安装](install)
 * [快速开始](quick-start)
 * [binder](binder)
 * [render](render)
