@@ -7,14 +7,14 @@ import (
     "log"
     "time"
 
-    "github.com/mivinci/nut"
-    "github.com/mivinci/nut/middlewares/cache"
+    "github.com/mivinci/abc"
+    "github.com/mivinci/abc/middlewares/cache"
 )
 
 func main() {
-    e := nut.New()
+    e := abc.New()
     store := cache.New(time.Minute)
-    e.GET("/cache", store.ServeHTTP, func(c nut.Context) {
+    e.GET("/cache", store.ServeHTTP, func(c abc.Context) {
         c.Store.Set(cache.KeyCtx, "XJJ from cache")
     })
     e.Start(":8000")
