@@ -1,4 +1,4 @@
-Nut is a, oh sorry! is going to be a web framework with middlewares integrated. 🙄
+ABC is a, oh sorry! is going to be a web framework with middlewares integrated. 🙄
 
 写这个的原因很简单，只是想在写服务端程序的时候少写几行代码，现有框架太灵活，Nut 只提供我需要的部分。
 
