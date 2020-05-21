@@ -3,7 +3,7 @@
 ```go
 package main
 
-import "github.com/mivinci/nut"
+import "github.com/mivinci/abc"
 
 // User .
 type User struct {
@@ -19,7 +19,7 @@ func handler(c nut.Context) {
 }
 
 func main() {
-    e := nut.New()
+    e := abc.New()
     e.GET("/user", handler)
     e.POST("/user", handler)
     e.Start(":8000")
