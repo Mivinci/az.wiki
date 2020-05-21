@@ -7,7 +7,7 @@
 ```go
 package main
 
-import "github.com/mivinci/nut"
+import "github.com/mivinci/abc"
 
 func handler(c nut.Context) {
     id, ok := c.Params["id"]
@@ -19,7 +19,7 @@ func handler(c nut.Context) {
 }
 
 func main() {
-    e := nut.New()
+    e := abc.New()
     e.GET("/user/:id", handler)
     e.POST("/user/:id", handler)
     e.PUT("/user/:id", handler)
