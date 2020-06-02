@@ -9,7 +9,7 @@ package main
 
 import "github.com/mivinci/abc"
 
-func handler(c nut.Context) {
+func handler(c abc.Context) {
     id, ok := c.Params["id"]
     if !ok {
         c.AbortWithStatus(400)
